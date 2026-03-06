@@ -1,0 +1,2 @@
+[06-Mar-2026 18:23:24 UTC] PHP Warning:  Undefined array key "host" in /workspaces/A1-Child-Theme---UX221/.wordpress/wp-includes/pluggable.php on line 1721
+[06-Mar-2026 18:25:28 UTC] PHP Warning:  Undefined variable $parent_theme_name in /workspaces/A1-Child-Theme---UX221/.wordpress/wp-content/mu-plugins/one-click-child-theme/templates/create_child_form.php on line 18
